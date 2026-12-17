@@ -1,0 +1,5 @@
+# Pin the toolchain used to rebuild this recovery-critical tool (regenerates
+# the gpg-primary key from steel wallet #2). soul/Justfile import-gpg-key runs
+# target/debug/bip39key, so `cargo build` (debug) is the expected build.
+[tools]
+rust = "1.100.1"
